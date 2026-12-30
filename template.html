@@ -9,93 +9,172 @@
 <meta property="og:description" content="منبه شاشة كاملة بدون زر إيقاف، الإيقاف بباركود وسيلفي، مواقيت الصلاة والأذان بدون إنترنت.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0B2B2A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56'%3E%3Cpath d='M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z' fill='none' stroke='%23D9B45B' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="icon" href="ORN_data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' %3E%3Cg fill='none' stroke='%23D9B45B' stroke-opacity='0.5' stroke-width='1'%3E%3Cpath d='M2 38 C2 18 18 2 38 2'/%3E%3Cpath d='M2 30 C2 14 14 2 30 2'/%3E%3C/g%3E%3Cpath d='M2 38 l3.5 -3.5 3.5 3.5 -3.5 3.5 z' fill='%23D9B45B' fill-opacity='0.55'/%3E%3C/svg%3E">
 <style>
-:root{--night:#0B2B2A;--card:#12403D;--gold:#D9B45B;--cream:#F6F1E4}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{background:var(--night);color:var(--cream);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic","Cairo",system-ui,-apple-system,sans-serif;line-height:1.85;-webkit-text-size-adjust:100%}
-a{color:var(--gold)}
-.hero{position:relative;background:var(--card);border-radius:0 0 160px 160px;padding:46px 22px 58px;text-align:center;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z' fill='none' stroke='%23D9B45B' stroke-opacity='0.14' stroke-width='1'/%3E%3C/svg%3E");background-size:56px 56px;pointer-events:none}
-.hero>*{position:relative}
-.mark{width:66px;height:66px;fill:var(--gold);display:block;margin:0 auto}
-h1{font-size:34px;line-height:1.4;margin:14px 0 6px;font-weight:700;letter-spacing:0}
-.tag{color:var(--gold);font-size:17px;margin:0;font-weight:600}
-.chip{display:inline-block;margin-top:16px;border:2px solid var(--gold);border-radius:32px;padding:5px 18px;color:var(--gold);font-size:14px}
-main{max-width:720px;margin:0 auto;padding:26px 18px 40px}
-.lead{font-size:16.5px;margin:0 0 8px}
-.cta{display:block;background:var(--gold);color:#0B2B2A;text-align:center;text-decoration:none;font-weight:700;font-size:19px;border-radius:32px;padding:15px 20px;margin:22px 0 6px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
-.cta span{display:block;font-weight:400;font-size:13px;opacity:.8;margin-top:3px}
-.under{text-align:center;font-size:13px;opacity:.65;margin:0}
-h2{font-size:21px;margin:38px 0 14px;color:var(--gold);font-weight:700}
-ul.features{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-ul.features li{background:var(--card);border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
-ul.features li svg{flex:0 0 20px;width:20px;height:20px;margin-top:6px;fill:none;stroke:var(--gold);stroke-width:2}
-ul.features b{display:block;font-size:16px;font-weight:700}
-ul.features span{font-size:14.5px;opacity:.86}
-ol.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:12px}
-ol.steps li{counter-increment:s;background:var(--card);border-radius:18px;padding:14px 16px;display:flex;gap:12px;font-size:15px}
-ol.steps li:before{content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-size:14px;font-weight:700;margin-top:2px}
-.note{border:2px solid var(--gold);border-radius:32px;padding:16px 20px;background:rgba(217,180,91,.07);font-size:15px;margin:26px 0 0}
-.note b{color:var(--gold)}
-.notes{background:var(--card);border-radius:18px;padding:14px 18px 14px 20px;margin:0}
-.notes ul{margin:0;padding-inline-start:20px}
-.notes li{font-size:15px;margin:6px 0}
-footer{text-align:center;font-size:13px;opacity:.6;padding:18px 18px 46px;border-top:1px solid rgba(217,180,91,.18);margin-top:34px}
-@media(min-width:640px){
-  .hero{padding:60px 30px 70px;border-radius:0 0 200px 200px}
-  h1{font-size:42px}
-  ul.features{grid-template-columns:1fr 1fr}
-  main{padding:34px 24px 50px}
+:root{
+  --night:#0B2B2A; --card:#12403D; --gold:#D9B45B; --cream:#F6F1E4;
+  --gold-soft:rgba(217,180,91,.55); --line:rgba(217,180,91,.22);
+  --gap:clamp(18px,4vw,26px); --pad:clamp(18px,5vw,28px);
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--night);color:var(--cream);
+  font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic","Cairo",system-ui,-apple-system,sans-serif;
+  line-height:1.95;font-size:16px;-webkit-text-size-adjust:100%;
+  text-rendering:optimizeLegibility;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 var(--pad)}
+a{color:var(--gold);text-underline-offset:4px}
+
+/* ===== hero ===== */
+.hero{position:relative;background:var(--card);overflow:hidden;
+  border-radius:0 0 clamp(60px,18vw,150px) clamp(60px,18vw,150px);
+  padding:clamp(28px,7vw,52px) var(--pad) clamp(34px,8vw,58px);text-align:center}
+.hero:before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56' %3E%3Cpath d='M54.00 28.00 L46.63 31.71 L52.02 37.95 L43.80 38.56 L46.38 46.38 L38.56 43.80 L37.95 52.02 L31.71 46.63 L28.00 54.00 L24.29 46.63 L18.05 52.02 L17.44 43.80 L9.62 46.38 L12.20 38.56 L3.98 37.95 L9.37 31.71 L2.00 28.00 L9.37 24.29 L3.98 18.05 L12.20 17.44 L9.62 9.62 L17.44 12.20 L18.05 3.98 L24.29 9.37 L28.00 2.00 L31.71 9.37 L37.95 3.98 L38.56 12.20 L46.38 9.62 L43.80 17.44 L52.02 18.05 L46.63 24.29 Z' fill='none' stroke='%23D9B45B' stroke-opacity='0.13' stroke-width='1'/%3E%3C/svg%3E");background-size:56px 56px;opacity:.9}
+.hero:after{content:"";position:absolute;inset-inline:0;bottom:0;height:14px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 14' %3E%3Cg fill='none' stroke='%23D9B45B' stroke-opacity='0.35'%3E%3Cpath d='M0 12 H56'/%3E%3Cpath d='M14 12 V4 M28 12 V4 M42 12 V4'/%3E%3C/g%3E%3Cpath d='M28 0 l5 5 -5 5 -5 -5 z' fill='none' stroke='%23D9B45B' stroke-opacity='0.5'/%3E%3C/svg%3E");background-repeat:repeat-x;opacity:.5}
+.hero>*{position:relative;z-index:1}
+.arch{position:relative;width:min(240px,74vw);margin:0 auto;padding-top:8px}
+.arch .archline{display:block;width:100%;height:auto;opacity:.95}
+.arch .mark{position:absolute;inset-inline:0;top:clamp(26px,8vw,44px);margin:auto;
+  width:clamp(44px,12vw,58px);height:auto;fill:var(--gold)}
+h1{font-size:clamp(30px,8vw,40px);line-height:1.45;margin:clamp(10px,3vw,16px) 0 4px;font-weight:700;letter-spacing:0}
+.tag{color:var(--gold);font-size:clamp(14px,3.6vw,17px);margin:0;font-weight:600;opacity:.95}
+.chip{display:inline-flex;align-items:center;gap:8px;margin-top:clamp(12px,3vw,18px);
+  border:1px solid var(--gold-soft);border-radius:32px;padding:5px 16px;color:var(--gold);font-size:13px}
+.chip svg{width:12px;height:12px;fill:var(--gold);opacity:.85}
+
+/* ===== sections ===== */
+main{padding:clamp(26px,6vw,40px) 0 clamp(30px,7vw,44px)}
+.lead{font-size:clamp(15.5px,4vw,17px);margin:0 0 clamp(18px,4vw,24px);opacity:.95}
+section{margin-top:clamp(34px,8vw,52px)}
+h2{font-size:clamp(19px,4.6vw,22px);margin:0 0 6px;color:var(--gold);font-weight:700;text-align:center}
+.divider{height:26px;margin:0 auto clamp(16px,4vw,22px);width:min(320px,86%);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 26' %3E%3Cg fill='none' stroke='%23D9B45B' stroke-opacity='0.45'%3E%3Cpath d='M0 13 H128'/%3E%3Cpath d='M192 13 H320'/%3E%3C/g%3E%3Cpath d='M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z' transform='translate(148 1)' fill='none' stroke='%23D9B45B' stroke-opacity='0.75' stroke-width='1.2'/%3E%3Cpath d='M140 13 l4 -4 4 4 -4 4 z' fill='%23D9B45B' fill-opacity='0.6'/%3E%3Cpath d='M172 13 l4 -4 4 4 -4 4 z' fill='%23D9B45B' fill-opacity='0.6'/%3E%3C/svg%3E") no-repeat center/contain}
+
+/* ===== cta ===== */
+.cta{display:block;background:var(--gold);color:#0B2B2A;text-align:center;text-decoration:none;
+  font-weight:700;font-size:clamp(17px,4.4vw,19px);border-radius:32px;padding:15px 22px;
+  margin:clamp(18px,4vw,24px) auto 8px;max-width:520px;
+  box-shadow:0 10px 26px rgba(0,0,0,.34);border:1px solid rgba(255,255,255,.16)}
+.cta span{display:block;font-weight:400;font-size:12.5px;opacity:.82;margin-top:3px}
+.under{text-align:center;font-size:12.5px;opacity:.6;margin:0}
+
+/* ===== features ===== */
+ul.features{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ul.features li{position:relative;background:var(--card);border-radius:18px;
+  padding:16px 18px;display:flex;gap:14px;align-items:flex-start;
+  border:1px solid var(--line);overflow:hidden}
+ul.features li:after{content:"";position:absolute;top:0;inset-inline-start:0;width:34px;height:34px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' %3E%3Cg fill='none' stroke='%23D9B45B' stroke-opacity='0.5' stroke-width='1'%3E%3Cpath d='M2 38 C2 18 18 2 38 2'/%3E%3Cpath d='M2 30 C2 14 14 2 30 2'/%3E%3C/g%3E%3Cpath d='M2 38 l3.5 -3.5 3.5 3.5 -3.5 3.5 z' fill='%23D9B45B' fill-opacity='0.55'/%3E%3C/svg%3E") no-repeat top left/contain;opacity:.5;pointer-events:none}
+ul.features .star{flex:0 0 22px;width:22px;height:22px;margin-top:7px;fill:none;stroke:var(--gold);stroke-width:1.4}
+ul.features b{display:block;font-size:15.5px;font-weight:700;margin-bottom:1px}
+ul.features span{font-size:14px;opacity:.82;line-height:1.85}
+
+/* ===== steps ===== */
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0;position:relative}
+ol.steps:before{content:"";position:absolute;inset-inline-start:13px;top:10px;bottom:10px;width:1px;
+  background:linear-gradient(var(--line),rgba(217,180,91,.5),var(--line))}
+ol.steps li{counter-increment:s;position:relative;padding:0 44px 0 0;margin-bottom:14px;font-size:14.5px;opacity:.94}
+ol.steps li:last-child{margin-bottom:0}
+ol.steps li:before{content:counter(s);position:absolute;inset-inline-start:0;top:2px;width:27px;height:27px;
+  border-radius:50%;border:1px solid var(--gold-soft);background:var(--night);color:var(--gold);
+  display:grid;place-items:center;font-size:13px;font-weight:700}
+
+/* ===== note + release notes ===== */
+.note{position:relative;border:1px solid var(--gold-soft);border-radius:22px;
+  padding:18px 20px;background:rgba(217,180,91,.06);font-size:14.5px}
+.note:after{content:"";position:absolute;bottom:0;inset-inline-end:0;width:34px;height:34px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40' %3E%3Cg fill='none' stroke='%23D9B45B' stroke-opacity='0.5' stroke-width='1'%3E%3Cpath d='M2 38 C2 18 18 2 38 2'/%3E%3Cpath d='M2 30 C2 14 14 2 30 2'/%3E%3C/g%3E%3Cpath d='M2 38 l3.5 -3.5 3.5 3.5 -3.5 3.5 z' fill='%23D9B45B' fill-opacity='0.55'/%3E%3C/svg%3E") no-repeat bottom right/contain;transform:rotate(180deg);opacity:.45}
+.note b{color:var(--gold)}
+.notes{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 20px}
+.notes ul{margin:0;padding-inline-start:18px}
+.notes li{font-size:14.5px;margin:7px 0;opacity:.92}
+.notes li::marker{color:var(--gold)}
+
+/* ===== footer ===== */
+footer{margin-top:clamp(34px,8vw,50px);padding:0 var(--pad) clamp(34px,8vw,46px);text-align:center}
+footer .band{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 14' %3E%3Cg fill='none' stroke='%23D9B45B' stroke-opacity='0.35'%3E%3Cpath d='M0 12 H56'/%3E%3Cpath d='M14 12 V4 M28 12 V4 M42 12 V4'/%3E%3C/g%3E%3Cpath d='M28 0 l5 5 -5 5 -5 -5 z' fill='none' stroke='%23D9B45B' stroke-opacity='0.5'/%3E%3C/svg%3E") repeat-x center;opacity:.5;margin-bottom:18px}
+footer p{margin:0;font-size:12.5px;opacity:.6;line-height:2}
+
+@media(min-width:700px){
+  body{font-size:16.5px}
+  ul.features{grid-template-columns:1fr 1fr;gap:14px}
+  ul.features li{padding:18px 20px}
+  .hero{padding-top:clamp(40px,5vw,60px)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <header class="hero">
-  <svg class="mark" viewBox="0 -960 960 960" aria-hidden="true"><path d="M40-120v-491q-18-11-29-28.5T0-680q0-23 24-56t56-64q32 31 56 64t24 56q0 23-11 40.5T120-611v171h80v-80q0-25 16-48t46-30q-11-17-16.5-37t-5.5-41q0-40 19-74t51-56l170-114 170 114q32 22 51 56t19 74q0 21-5.5 41T698-598q30 7 46 30t16 48v80h80v-171q-18-11-29-28.5T800-680q0-23 24-56t56-64q32 31 56 64t24 56q0 23-11 40.5T920-611v491H520v-160q0-17-11.5-28.5T480-320q-17 0-28.5 11.5T440-280v160H40Zm356-480h168q32 0 54-22t22-54q0-20-9-36.5T606-740l-126-84-126 84q-16 11-25 27.5t-9 36.5q0 32 22 54t54 22ZM120-200h240v-80q0-50 35-85t85-35q50 0 85 35t35 85v80h240v-160H680v-160H280v160H120v160Zm360-320Zm0-80Zm0 2Z"/></svg>
+  <div class="arch">
+    <svg class="archline" viewBox="0 0 240 176" aria-hidden="true"><use href="#archshape"/></svg>
+    <svg class="mark" viewBox="0 -960 960 960" aria-hidden="true"><path d="M40-120v-491q-18-11-29-28.5T0-680q0-23 24-56t56-64q32 31 56 64t24 56q0 23-11 40.5T120-611v171h80v-80q0-25 16-48t46-30q-11-17-16.5-37t-5.5-41q0-40 19-74t51-56l170-114 170 114q32 22 51 56t19 74q0 21-5.5 41T698-598q30 7 46 30t16 48v80h80v-171q-18-11-29-28.5T800-680q0-23 24-56t56-64q32 31 56 64t24 56q0 23-11 40.5T920-611v491H520v-160q0-17-11.5-28.5T480-320q-17 0-28.5 11.5T440-280v160H40Zm356-480h168q32 0 54-22t22-54q0-20-9-36.5T606-740l-126-84-126 84q-16 11-25 27.5t-9 36.5q0 32 22 54t54 22ZM120-200h240v-80q0-50 35-85t85-35q50 0 85 35t35 85v80h240v-160H680v-160H280v160H120v160Zm360-320Zm0-80Zm0 2Z"/></svg>
+  </div>
   <h1>منبه الفجر</h1>
   <p class="tag">منبه مش بيتقفل، وتحدي تصوّره قبل ما ينطفي</p>
-  <div class="chip">آخر إصدار {{VERSION}} · {{DATE_AR}}</div>
+  <div class="chip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg> آخر إصدار {{VERSION}} · {{DATE_AR}}</div>
 </header>
-<main>
+
+<main class="wrap">
   <p class="lead">تطبيق أندرويد بيخلي الفجر أسهل حاجة في يومك: المنبه يرن على شاشة كاملة، ومش بيتقفل غير لما تقوم وتصوّر الباركود المسجّل جنب الحوض. ولو حاولت تغش، الكاميرا الأمامية بتطلب سيلفي.</p>
 
   <a class="cta" href="{{DOWNLOAD_URL}}">نزّل التطبيق<span>{{APK_SIZE}} ميجا · إصدار {{VERSION}} · أندرويد ٧ وأحدث</span></a>
   <p class="under">تحميل مباشر، بدون حساب ولا تسجيل.</p>
 
-  <h2>المميزات</h2>
-  <ul class="features">
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>منبه مش بيتقفل</b><span>شاشة كاملة، مفيش زر إيقاف، والصوت يعلو تدريجيًا مع اهتزاز.</span></div></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>الإيقاف بباركود</b><span>سجّل باركود أي علبة ثابتة جنب الحوض، والمنبه مش بيقف غير لما تصوّره.</span></div></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>٣ محاولات وبعدها سيلفي</b><span>لو الباركود مش بيتقرأ، التطبيق بيحوّلك تلقائيًا للكاميرا الأمامية.</span></div></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>سيلفي في نور كافي</b><span>الصورة الضلمة بتترفض، والمطلوب وش واحد من ٣ زوايا مختلفة.</span></div></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>تأكيد بعد ١٠ دقايق</b><span>سيلفي تاني بعد عشر دقايق، عشان يتأكد إنك قمت فعلًا مش بس قفلت المنبه.</span></div></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>مواقيت الصلاة والأذان</b><span>الخمس صلوات بدون إنترنت بطريقة الهيئة المصرية العامة للمساحة، وأذان لكل صلاة، وتقدر تحط ملف أذان من موبايلك.</span></div></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>ويدجتس على الشاشة الرئيسية</b><span>الصلاة القادمة، ومواقيت اليوم، ونسخة مصغّرة.</span></div></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>نايم بره البيت</b><span>باركود مؤقت للسفر، وأيام الالتزام بتتحسب لك مع كل فجر.</span></div></li>
-    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>من أندرويد ٧ وأحدث</b><span>بيشتغل على الموبايلات القديمة زي الجديدة.</span></div></li>
-  </ul>
+  <section>
+    <h2>المميزات</h2>
+    <div class="divider" role="presentation"></div>
+    <ul class="features">
+      <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg><div><b>منبه مش بيتقفل</b><span>شاشة كاملة، مفيش زر إيقاف، والصوت يعلو تدريجيًا مع اهتزاز.</span></div></li>
+      <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg><div><b>الإيقاف بباركود</b><span>سجّل باركود أي علبة ثابتة جنب الحوض، والمنبه مش بيقف غير لما تصوّره.</span></div></li>
+      <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg><div><b>٣ محاولات وبعدها سيلفي</b><span>لو الباركود مش بيتقرأ، التطبيق بيحوّلك تلقائيًا للكاميرا الأمامية.</span></div></li>
+      <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg><div><b>سيلفي في نور كافي</b><span>الصورة الضلمة بتترفض، والمطلوب وش واحد من ٣ زوايا مختلفة.</span></div></li>
+      <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg><div><b>تأكيد بعد ١٠ دقايق</b><span>سيلفي تاني بعد عشر دقايق، عشان يتأكد إنك قمت فعلًا مش بس قفلت المنبه.</span></div></li>
+      <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg><div><b>مواقيت الصلاة والأذان</b><span>الخمس صلوات بدون إنترنت بطريقة الهيئة المصرية العامة للمساحة، وأذان لكل صلاة، وتقدر تحط ملف أذان من موبايلك.</span></div></li>
+      <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg><div><b>ويدجتس على الشاشة الرئيسية</b><span>الصلاة القادمة بعدّاد تنازلي، ومواقيت اليوم، ونسخة مصغّرة.</span></div></li>
+      <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg><div><b>نايم بره البيت</b><span>باركود مؤقت للسفر، وأيام الالتزام بتتحسب لك مع كل فجر.</span></div></li>
+      <li><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.00 1.00 L13.99 7.20 L19.78 4.22 L16.80 10.01 L23.00 12.00 L16.80 13.99 L19.78 19.78 L13.99 16.80 L12.00 23.00 L10.01 16.80 L4.22 19.78 L7.20 13.99 L1.00 12.00 L7.20 10.01 L4.22 4.22 L10.01 7.20 Z"/></svg><div><b>من أندرويد ٧ وأحدث</b><span>بيشتغل على الموبايلات القديمة زي الجديدة.</span></div></li>
+    </ul>
+  </section>
 
-  <h2>طريقة التثبيت</h2>
-  <ol class="steps">
-    <li>اضغط زر التحميل فوق، ولو المتصفح سأل، اختار «تنزيل على أي حال».</li>
-    <li>افتح الملف اللي اتنزّل من الإشعار أو من مجلد التنزيلات.</li>
-    <li>لو ظهرت رسالة إن التثبيت من مصدر غير معروف ممنوع، اضغط «الإعدادات» واسمح للمتصفح أو مدير الملفات بالتثبيت.</li>
-    <li>أول ما تفتح التطبيق، اسمح بالموقع والإشعارات والكاميرا والمنبهات الدقيقة، وألغِ تقييد البطارية للتطبيق.</li>
-    <li>سجّل باركود جنب الحوض من داخل التطبيق، وجرّب المنبه والشاشة مقفولة قبل أول يوم.</li>
-  </ol>
+  <section>
+    <h2>طريقة التثبيت</h2>
+    <div class="divider" role="presentation"></div>
+    <ol class="steps">
+      <li>اضغط زر التحميل فوق، ولو المتصفح سأل، اختار «تنزيل على أي حال».</li>
+      <li>افتح الملف اللي اتنزّل من الإشعار أو من مجلد التنزيلات.</li>
+      <li>لو ظهرت رسالة إن التثبيت من مصدر غير معروف ممنوع، اضغط «الإعدادات» واسمح للمتصفح أو مدير الملفات بالتثبيت.</li>
+      <li>أول ما تفتح التطبيق، اسمح بالموقع والإشعارات والكاميرا والمنبهات الدقيقة، وألغِ تقييد البطارية للتطبيق.</li>
+      <li>سجّل باركود جنب الحوض من داخل التطبيق، وجرّب المنبه والشاشة مقفولة قبل أول يوم.</li>
+    </ol>
+    <p class="note" style="margin-top:20px"><b>خصوصيتك:</b> الصور بتتفحص على الموبايل نفسه للتأكد إن فيه وش واحد في إضاءة كافية، ومش بتترفع على أي سيرفر ومش بتتخزن في التطبيق.</p>
+  </section>
 
-  <p class="note"><b>خصوصيتك:</b> الصور بتتفحص على الموبايل نفسه للتأكد إن فيه وش واحد في إضاءة كافية، ومش بتترفع على أي سيرفر ومش بتتخزن في التطبيق.</p>
-
-  <h2>الجديد في النسخة {{VERSION}}</h2>
-  <div class="notes">{{NOTES_HTML}}</div>
-
-  <a class="cta" href="{{DOWNLOAD_URL}}">نزّل التطبيق<span>{{APK_SIZE}} ميجا · إصدار {{VERSION}}</span></a>
+  <section>
+    <h2>الجديد في النسخة {{VERSION}}</h2>
+    <div class="divider" role="presentation"></div>
+    <div class="notes">{{NOTES_HTML}}</div>
+    <a class="cta" href="{{DOWNLOAD_URL}}">نزّل التطبيق<span>{{APK_SIZE}} ميجا · إصدار {{VERSION}}</span></a>
+  </section>
 </main>
+
 <footer>
-  منبه الفجر · إصدار {{VERSION}} · آخر تحديث {{DATE_AR}}<br>
-  <a href="{{RELEASES_URL}}">كل الإصدارات</a>
+  <div class="band" role="presentation"></div>
+  <p>منبه الفجر · إصدار {{VERSION}} · آخر تحديث {{DATE_AR}}<br>
+  <a href="{{RELEASES_URL}}">كل الإصدارات</a></p>
 </footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="archshape" viewBox="0 0 240 176">
+    <g fill="none" stroke="#D9B45B" stroke-width="1.1">
+      <path d="M24 176 V104 C24 60 62 24 120 14 C178 24 216 60 216 104 V176" stroke-opacity="0.5"/>
+      <path d="M38 176 V106 C38 68 70 36 120 27 C170 36 202 68 202 106 V176" stroke-opacity="0.22"/>
+    </g>
+    <path d="M120 2 l6 6 -6 6 -6 -6 z" fill="#D9B45B" fill-opacity="0.75"/>
+    <path d="M103 13 l4 4 -4 4 -4 -4 z" fill="#D9B45B" fill-opacity="0.35"/>
+    <path d="M137 13 l4 4 -4 4 -4 -4 z" fill="#D9B45B" fill-opacity="0.35"/>
+  </symbol>
+</svg>
 </body>
 </html>
