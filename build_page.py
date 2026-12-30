@@ -66,7 +66,7 @@ def main():
             .replace("{{VERSION}}", html.escape(version))
             .replace("{{DATE_AR}}", arabic_date(rel["published_at"]))
             .replace("{{NOTES_HTML}}", notes_to_html(rel.get("body")))
-            .replace("{{APK_SIZE}}", str(size_mb))
+            .replace("{{APK_SIZE}}", str(size_mb) if size_mb else "")
             .replace("{{DOWNLOAD_URL}}", DOWNLOAD_URL)
             .replace("{{RELEASES_URL}}", RELEASES_URL))
 
