@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منبه الفجر — منبه مش بيتقفل</title>
+<meta name="description" content="منبه الفجر: منبه شاشة كاملة بدون زر إيقاف، الإيقاف بباركود وسيلفي، مواقيت الصلاة والأذان بدون إنترنت، وويدجتس. من أندرويد ٧ وأحدث.">
+<meta property="og:title" content="منبه الفجر — منبه مش بيتقفل">
+<meta property="og:description" content="منبه شاشة كاملة بدون زر إيقاف، الإيقاف بباركود وسيلفي، مواقيت الصلاة والأذان بدون إنترنت.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B2B2A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 56 56'%3E%3Cpath d='M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z' fill='none' stroke='%23D9B45B' stroke-width='2.5'/%3E%3C/svg%3E">
+<style>
+:root{--night:#0B2B2A;--card:#12403D;--gold:#D9B45B;--cream:#F6F1E4}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--night);color:var(--cream);font-family:"Segoe UI",Tahoma,"Noto Kufi Arabic","Cairo",system-ui,-apple-system,sans-serif;line-height:1.85;-webkit-text-size-adjust:100%}
+a{color:var(--gold)}
+.hero{position:relative;background:var(--card);border-radius:0 0 160px 160px;padding:46px 22px 58px;text-align:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cpath d='M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z' fill='none' stroke='%23D9B45B' stroke-opacity='0.14' stroke-width='1'/%3E%3C/svg%3E");background-size:56px 56px;pointer-events:none}
+.hero>*{position:relative}
+.mark{width:66px;height:66px;fill:var(--gold);display:block;margin:0 auto}
+h1{font-size:34px;line-height:1.4;margin:14px 0 6px;font-weight:700;letter-spacing:0}
+.tag{color:var(--gold);font-size:17px;margin:0;font-weight:600}
+.chip{display:inline-block;margin-top:16px;border:2px solid var(--gold);border-radius:32px;padding:5px 18px;color:var(--gold);font-size:14px}
+main{max-width:720px;margin:0 auto;padding:26px 18px 40px}
+.lead{font-size:16.5px;margin:0 0 8px}
+.cta{display:block;background:var(--gold);color:#0B2B2A;text-align:center;text-decoration:none;font-weight:700;font-size:19px;border-radius:32px;padding:15px 20px;margin:22px 0 6px;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.cta span{display:block;font-weight:400;font-size:13px;opacity:.8;margin-top:3px}
+.under{text-align:center;font-size:13px;opacity:.65;margin:0}
+h2{font-size:21px;margin:38px 0 14px;color:var(--gold);font-weight:700}
+ul.features{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ul.features li{background:var(--card);border-radius:18px;padding:14px 16px;display:flex;gap:12px;align-items:flex-start}
+ul.features li svg{flex:0 0 20px;width:20px;height:20px;margin-top:6px;fill:none;stroke:var(--gold);stroke-width:2}
+ul.features b{display:block;font-size:16px;font-weight:700}
+ul.features span{font-size:14.5px;opacity:.86}
+ol.steps{list-style:none;counter-reset:s;padding:0;margin:0;display:grid;gap:12px}
+ol.steps li{counter-increment:s;background:var(--card);border-radius:18px;padding:14px 16px;display:flex;gap:12px;font-size:15px}
+ol.steps li:before{content:counter(s);flex:0 0 28px;height:28px;border-radius:50%;border:2px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-size:14px;font-weight:700;margin-top:2px}
+.note{border:2px solid var(--gold);border-radius:32px;padding:16px 20px;background:rgba(217,180,91,.07);font-size:15px;margin:26px 0 0}
+.note b{color:var(--gold)}
+.notes{background:var(--card);border-radius:18px;padding:14px 18px 14px 20px;margin:0}
+.notes ul{margin:0;padding-inline-start:20px}
+.notes li{font-size:15px;margin:6px 0}
+footer{text-align:center;font-size:13px;opacity:.6;padding:18px 18px 46px;border-top:1px solid rgba(217,180,91,.18);margin-top:34px}
+@media(min-width:640px){
+  .hero{padding:60px 30px 70px;border-radius:0 0 200px 200px}
+  h1{font-size:42px}
+  ul.features{grid-template-columns:1fr 1fr}
+  main{padding:34px 24px 50px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg class="mark" viewBox="0 -960 960 960" aria-hidden="true"><path d="M40-120v-491q-18-11-29-28.5T0-680q0-23 24-56t56-64q32 31 56 64t24 56q0 23-11 40.5T120-611v171h80v-80q0-25 16-48t46-30q-11-17-16.5-37t-5.5-41q0-40 19-74t51-56l170-114 170 114q32 22 51 56t19 74q0 21-5.5 41T698-598q30 7 46 30t16 48v80h80v-171q-18-11-29-28.5T800-680q0-23 24-56t56-64q32 31 56 64t24 56q0 23-11 40.5T920-611v491H520v-160q0-17-11.5-28.5T480-320q-17 0-28.5 11.5T440-280v160H40Zm356-480h168q32 0 54-22t22-54q0-20-9-36.5T606-740l-126-84-126 84q-16 11-25 27.5t-9 36.5q0 32 22 54t54 22ZM120-200h240v-80q0-50 35-85t85-35q50 0 85 35t35 85v80h240v-160H680v-160H280v160H120v160Zm360-320Zm0-80Zm0 2Z"/></svg>
+  <h1>منبه الفجر</h1>
+  <p class="tag">منبه مش بيتقفل، وتحدي تصوّره قبل ما ينطفي</p>
+  <div class="chip">آخر إصدار {{VERSION}} · {{DATE_AR}}</div>
+</header>
+<main>
+  <p class="lead">تطبيق أندرويد بيخلي الفجر أسهل حاجة في يومك: المنبه يرن على شاشة كاملة، ومش بيتقفل غير لما تقوم وتصوّر الباركود المسجّل جنب الحوض. ولو حاولت تغش، الكاميرا الأمامية بتطلب سيلفي.</p>
+
+  <a class="cta" href="{{DOWNLOAD_URL}}">نزّل التطبيق<span>{{APK_SIZE}} ميجا · إصدار {{VERSION}} · أندرويد ٧ وأحدث</span></a>
+  <p class="under">تحميل مباشر، بدون حساب ولا تسجيل.</p>
+
+  <h2>المميزات</h2>
+  <ul class="features">
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>منبه مش بيتقفل</b><span>شاشة كاملة، مفيش زر إيقاف، والصوت يعلو تدريجيًا مع اهتزاز.</span></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>الإيقاف بباركود</b><span>سجّل باركود أي علبة ثابتة جنب الحوض، والمنبه مش بيقف غير لما تصوّره.</span></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>٣ محاولات وبعدها سيلفي</b><span>لو الباركود مش بيتقرأ، التطبيق بيحوّلك تلقائيًا للكاميرا الأمامية.</span></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>سيلفي في نور كافي</b><span>الصورة الضلمة بتترفض، والمطلوب وش واحد من ٣ زوايا مختلفة.</span></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>تأكيد بعد ١٠ دقايق</b><span>سيلفي تاني بعد عشر دقايق، عشان يتأكد إنك قمت فعلًا مش بس قفلت المنبه.</span></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>مواقيت الصلاة والأذان</b><span>الخمس صلوات بدون إنترنت بطريقة الهيئة المصرية العامة للمساحة، وأذان لكل صلاة، وتقدر تحط ملف أذان من موبايلك.</span></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>ويدجتس على الشاشة الرئيسية</b><span>الصلاة القادمة، ومواقيت اليوم، ونسخة مصغّرة.</span></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>نايم بره البيت</b><span>باركود مؤقت للسفر، وأيام الالتزام بتتحسب لك مع كل فجر.</span></div></li>
+    <li><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M54.00 28.00L45.55 35.27L46.38 46.38L35.27 45.55L28.00 54.00L20.73 45.55L9.62 46.38L10.45 35.27L2.00 28.00L10.45 20.73L9.62 9.62L20.73 10.45L28.00 2.00L35.27 10.45L46.38 9.62L45.55 20.73Z"/></svg><div><b>من أندرويد ٧ وأحدث</b><span>بيشتغل على الموبايلات القديمة زي الجديدة.</span></div></li>
+  </ul>
+
+  <h2>طريقة التثبيت</h2>
+  <ol class="steps">
+    <li>اضغط زر التحميل فوق، ولو المتصفح سأل، اختار «تنزيل على أي حال».</li>
+    <li>افتح الملف اللي اتنزّل من الإشعار أو من مجلد التنزيلات.</li>
+    <li>لو ظهرت رسالة إن التثبيت من مصدر غير معروف ممنوع، اضغط «الإعدادات» واسمح للمتصفح أو مدير الملفات بالتثبيت.</li>
+    <li>أول ما تفتح التطبيق، اسمح بالموقع والإشعارات والكاميرا والمنبهات الدقيقة، وألغِ تقييد البطارية للتطبيق.</li>
+    <li>سجّل باركود جنب الحوض من داخل التطبيق، وجرّب المنبه والشاشة مقفولة قبل أول يوم.</li>
+  </ol>
+
+  <p class="note"><b>خصوصيتك:</b> الصور بتتفحص على الموبايل نفسه للتأكد إن فيه وش واحد في إضاءة كافية، ومش بتترفع على أي سيرفر ومش بتتخزن في التطبيق.</p>
+
+  <h2>الجديد في النسخة {{VERSION}}</h2>
+  <div class="notes">{{NOTES_HTML}}</div>
+
+  <a class="cta" href="{{DOWNLOAD_URL}}">نزّل التطبيق<span>{{APK_SIZE}} ميجا · إصدار {{VERSION}}</span></a>
+</main>
+<footer>
+  منبه الفجر · إصدار {{VERSION}} · آخر تحديث {{DATE_AR}}<br>
+  <a href="{{RELEASES_URL}}">كل الإصدارات</a>
+</footer>
+</body>
+</html>
